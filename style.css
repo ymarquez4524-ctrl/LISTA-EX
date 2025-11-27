@@ -1,0 +1,68 @@
+@import
+url('https://fonts.googleapis.com/css?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'Poppins', sans-serif;
+}
+body {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ min-height: 100vh;
+ background: #0d0d0d;
+}
+.lista {
+ position: relative;
+ padding: 20px;
+}
+.lista h2 {
+ color: #e07c8d;
+ font-weight: 600;
+ letter-spacing: 1px;
+ margin-bottom: 15px;
+}
+.lista ul {
+ list-style: none;
+}
+.lista ul li {
+ position: relative;
+ left: 0;
+ margin: 8px 0;
+ border-left: 3px solid #e3b0c2;
+ padding: 10px 15px;
+ color: #d4d4d4;
+ cursor: pointer;
+ transition: 0.4s ease;
+ overflow: hidden;
+}
+/* Fondo que aparece al pasar el mouse */
+lista ul li::before {
+ content: '';
+ position: absolute;
+ inset: 0;
+ background: linear-gradient(90deg, #a13179, #d15a9b);
+ transform: scaleX(0);
+ transform-origin: left;
+ transition: transform 0.4s ease;
+ z-index: 0;
+}
+.lista ul li:hover::before {
+ transform: scaleX(1);
+}
+/* Desplazamiento suave */
+.lista ul li:hover {
+ left: 12px;
+}
+/* Texto */
+.lista ul li span {
+ position: relative;
+ z-index: 1;
+ color: #e6e6e6;
+ font-size: 15px;
+ transition: color 0.4s ease;
+}
+lista ul li:hover span {
+ color: #fff;
+}
